@@ -1,9 +1,9 @@
 <?php
-// Sesuaikan jika pengaturan MySQL Laragon kamu berbeda
+// Salin file ini menjadi config.php lalu isi sesuai konfigurasi MySQL lokal.
 $host = 'localhost';
-$db   = 'db_smart_archive';
-$user = 'root';
-$pass = 'root1234';
+$db = 'nama_database';
+$user = 'nama_user';
+$pass = 'ganti_dengan_password';
 
 $pdo = new PDO("mysql:host=$host;dbname=$db;charset=utf8mb4", $user, $pass, [
     PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
